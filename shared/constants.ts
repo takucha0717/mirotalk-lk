@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 // Shared by the Node server and the browser client (served at /shared).
 
-export const ROOM_NAME_RE = /^[A-Za-z0-9_-]{1,64}$/;
+export const ROOM_NAME_RE = /^[\p{L}\p{N}_-]{1,64}$/u;
 export const ROOM_NAME_MAX = 64;
 export const NAME_MAX = 32;
 export const PASSWORD_MIN = 4;
